@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP DF2B26M4SL,L3F
+D ESD Suppressors / TVS Diodes Bi-Directional ESD Protection Diode VRWM= 24V Rdy=0.2 Ohm CT=0.2pF
+K
+F https://componentsearchengine.com/Datasheets/1/DF2B26M4SL,L3F.pdf
+$ENDCMP
+#
+#End Doc Library

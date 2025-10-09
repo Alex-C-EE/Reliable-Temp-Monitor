@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 2.7,
-          "height": 4.1,
-          "width": 4.1
+          "drill": 0.0,
+          "height": 0.95,
+          "width": 0.8
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -59,6 +59,10 @@
         }
       ],
       "drc_exclusions": [
+        [
+          "courtyards_overlap|171348938|68813951|063067ba-c410-40ad-b8ae-996254389549|f3e82081-0dea-4193-8480-b8fc45b5db80",
+          ""
+        ],
         [
           "hole_clearance|167800000|58435001|06652ddb-9f2a-41e3-9692-ddbfdd0aab50|4622fda1-68d3-4ff7-bb1d-12ab1d3f499b",
           ""
@@ -80,23 +84,11 @@
           ""
         ],
         [
-          "hole_to_hole|117950000|54450000|772c3718-ed0f-40c7-bb75-401939471c51|cbe693fc-57be-4fd9-9e90-b8e240c874f0",
-          ""
-        ],
-        [
           "hole_to_hole|118540000|113050482|087c9590-8026-4bae-a70f-d8f5bfbdd74e|7e36638f-414a-4762-b1da-8fa6ffcf6a9f",
           ""
         ],
         [
           "hole_to_hole|118540000|115870482|087c9590-8026-4bae-a70f-d8f5bfbdd74e|c209e432-8640-4b6d-88db-63e6ef4450b5",
-          ""
-        ],
-        [
-          "hole_to_hole|118540000|53040000|7305cf71-58da-4f97-bb63-2ae477da4e36|cbe693fc-57be-4fd9-9e90-b8e240c874f0",
-          ""
-        ],
-        [
-          "hole_to_hole|118540000|55860000|c61a5102-915f-4c3f-96d2-09f7b203907b|cbe693fc-57be-4fd9-9e90-b8e240c874f0",
           ""
         ],
         [
@@ -117,26 +109,6 @@
         ],
         [
           "hole_to_hole|119950000|114460482|087c9590-8026-4bae-a70f-d8f5bfbdd74e|d38e5a33-894b-4c20-a0f1-6d00bd94bd7d",
-          ""
-        ],
-        [
-          "hole_to_hole|119950000|52450000|9bcb598a-8984-47e0-bff3-c6a43b759884|cbe693fc-57be-4fd9-9e90-b8e240c874f0",
-          ""
-        ],
-        [
-          "hole_to_hole|119950000|54450000|7106b25c-a55c-4e6b-8c83-563bdb487fcd|cbe693fc-57be-4fd9-9e90-b8e240c874f0",
-          ""
-        ],
-        [
-          "hole_to_hole|119950000|54450000|722b69f3-4323-4274-bc9b-2824858ccb0d|cbe693fc-57be-4fd9-9e90-b8e240c874f0",
-          ""
-        ],
-        [
-          "hole_to_hole|119950000|54450000|cbe693fc-57be-4fd9-9e90-b8e240c874f0|d9a1e482-95ba-4e3a-9b9d-d112069a5f37",
-          ""
-        ],
-        [
-          "hole_to_hole|119950000|54450000|cbe693fc-57be-4fd9-9e90-b8e240c874f0|f95a0480-d529-4a01-a065-e1a00df512a6",
           ""
         ],
         [
@@ -202,14 +174,6 @@
         [
           "hole_to_hole|179950000|54450000|c812e5e0-34da-41b2-b945-50bb9beeb68f|dfc22628-0953-4a06-95b9-80d129d9b093",
           ""
-        ],
-        [
-          "unconnected_items|167199999|96250000|690fe9c7-5dd2-4134-87e2-11968ff0e261|f2c018d7-8452-477d-8a70-57e887c9186c",
-          "Connected Externally"
-        ],
-        [
-          "unconnected_items|169349997|73124999|54e6a69c-9b67-4505-84e8-fad78ab395be|d2f6c546-d446-4c2e-9e12-95f562af77c1",
-          "Connected Externally"
         ]
       ],
       "meta": {

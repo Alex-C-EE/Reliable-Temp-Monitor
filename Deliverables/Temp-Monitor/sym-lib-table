@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Temp-Monitor")(type "KiCad")(uri "${KIPRJMOD}/Temp-Monitor.kicad_sym")(options "")(descr ""))
+)
